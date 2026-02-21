@@ -1,0 +1,18 @@
+{
+    "name": "Rusleo.BattleSim.TestTusk.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:55bc89babfc5b7146bb86bbe0fed30e7"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

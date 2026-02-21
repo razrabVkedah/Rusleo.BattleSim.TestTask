@@ -1,0 +1,14 @@
+{
+    "name": "Rusleo.BattleSim.TestTusk.Runtime",
+    "rootNamespace": "Rusleo.BattleSim.TestTusk.Runtime",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
